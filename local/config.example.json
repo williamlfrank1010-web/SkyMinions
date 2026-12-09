@@ -1,0 +1,6 @@
+{
+  "hypixelApiKey": "PASTE-YOUR-KEY-HERE",
+  "disableProfileLookup": false,
+  "paypalUsername": "your-paypal-name",
+  "donateDescription": "Thanks for supporting the project. Donations help keep it running."
+}
