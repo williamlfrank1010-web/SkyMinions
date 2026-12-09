@@ -1,4 +1,4 @@
 # Copy to .dev.vars for local testing with wrangler only. Never commit the real file.
-HYPIXEL_API_KEY=PASTE-YOUR-KEY-HERE
+308e95e5-5bb3-4840-ac00-dd16e99fe1fc
 # Set to true to turn off player lookups on a public deployment.
 DISABLE_PROFILE_LOOKUP=false
